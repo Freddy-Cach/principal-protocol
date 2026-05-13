@@ -1,0 +1,34 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# environment / secrets
+.env
+.env.*
+!.env.example
+auth.json
+secrets.json
+*.pem
+*.key
+
+# build / dist
+dist/
+build/
+node_modules/
+*.log
+
+# private case notes (until published)
+cases/private/
+cases/draft/
+
+# OS / temp
+tmp/
+.tmp/

@@ -1,0 +1,39 @@
+{
+  "name": "principal-protocol",
+  "version": "0.1.0",
+  "description": "Implementation kit for the Principal Protocol — a design pattern for AI agents that act on behalf of humans who cannot inspect the agent's code.",
+  "license": "MIT",
+  "homepage": "https://github.com/Freddy-Cach/principal-protocol",
+  "author": "Freddy Cach <federicocachero.tango@gmail.com>",
+  "skills": [
+    {
+      "name": "delegation-contract",
+      "path": "skills/delegation-contract",
+      "purpose": "Start a Delegation Episode: elicit context, draft Intent Brief, propose Delegation Contract.",
+      "priority": 60
+    },
+    {
+      "name": "agency-audit",
+      "path": "skills/agency-audit",
+      "purpose": "Detect rubber-stamping across past Delegation Episodes; flag compliance patterns.",
+      "priority": 30
+    },
+    {
+      "name": "consent-receipt",
+      "path": "skills/consent-receipt",
+      "purpose": "Close a Delegation Episode: generate Consent Receipt + Audit Note from contract + actual actions.",
+      "priority": 60
+    },
+    {
+      "name": "noncoder-office-hours",
+      "path": "skills/noncoder-office-hours",
+      "purpose": "7-question scope-narrowing for non-coding operators to convert vague intent into a Delegation Episode.",
+      "priority": 50
+    }
+  ],
+  "depends_on": {
+    "gbrain": ">=0.31.10",
+    "gstack": ">=1.31.0"
+  },
+  "protocol_version": "0.1"
+}
